@@ -1,6 +1,6 @@
 # Attestation Roadmap - Pakistan
 
-Pakistan document attestation guide by [SA Travel](https://aftablatif.cv). Open `index.html` for the formatted guide page.
+Pakistan document attestation guide by [SA Travel & Visa Consultancy](https://aftablatif.cv). Open `index.html` for the formatted guide page.
 
 > Always confirm the current requirement with the destination embassy, university or employer before you start. The sequence depends on the document and destination.
 
@@ -29,7 +29,7 @@ Police character certificates, medical documents, affidavits, powers of attorney
 - Do not laminate documents that still need stamps.
 - Never share passport or CNIC numbers on public pages.
 
-## Contact SA Travel
+## Contact SA Travel & Visa Consultancy
 
 - Website: https://aftablatif.cv
 - WhatsApp: [+92 321 8084550](https://wa.me/923218084550)
